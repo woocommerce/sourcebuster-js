@@ -86,7 +86,7 @@
     "sass": "^1.69.5",
     "vinyl-buffer": "^1.0.0",
     "vinyl-source-stream": "^1.0.0",
-    "watchify": "^2.1.1"
+    "watchify": "^4.0.0"
   },
   "overrides": {
     "graceful-fs": "^4.2.11",
