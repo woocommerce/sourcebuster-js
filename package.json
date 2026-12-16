@@ -66,7 +66,7 @@
     "browserify": "^7.0.0",
     "del": "^1.1.0",
     "gulp": "^3.0.0",
-    "gulp-autoprefixer": "^2.0.0",
+    "gulp-autoprefixer": "^8.0.0",
     "gulp-changed": "^1.1.0",
     "gulp-derequire": "^2.0.0",
     "gulp-header": "^1.2.2",
@@ -121,6 +121,9 @@
     },
     "liftoff": {
       "findup-sync": "^5.0.0"
+    },
+    "gulp-autoprefixer": {
+      "gulp": "$gulp"
     }
   }
 }
