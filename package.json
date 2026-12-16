@@ -70,7 +70,7 @@
     "gulp-changed": "^1.1.0",
     "gulp-derequire": "^2.0.0",
     "gulp-header": "^1.2.2",
-    "gulp-if": "^1.2.5",
+    "gulp-if": "^3.0.0",
     "gulp-jshint": "^2.1.0",
     "gulp-minify-css": "^0.3.11",
     "gulp-rename": "^1.2.0",
