@@ -118,6 +118,9 @@
     },
     "globule": {
       "minimatch": "^3.1.5"
+    },
+    "liftoff": {
+      "findup-sync": "^5.0.0"
     }
   }
 }
