@@ -112,6 +112,12 @@
     },
     "globby": {
       "glob": "^7.2.3"
+    },
+    "glob-watcher": {
+      "gaze": "^1.1.3"
+    },
+    "globule": {
+      "minimatch": "^3.1.5"
     }
   }
 }
