@@ -103,6 +103,15 @@
     },
     "gulp-util": {
       "lodash.template": "^4.18.1"
+    },
+    "glob-stream": {
+      "glob": {
+        "minimatch": "^3.1.5"
+      },
+      "minimatch": "^3.1.5"
+    },
+    "globby": {
+      "glob": "^7.2.3"
     }
   }
 }
